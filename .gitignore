@@ -1,9 +1,9 @@
-cd /Users/mac/Desktop/GeSheet\ Project/GeSheet-React-v215
 cat > .gitignore << 'EOF'
 node_modules/
 .env
 .env.local
 .DS_Store
+.gitignore
 dist/
 build/
 *.log
